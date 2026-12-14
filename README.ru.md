@@ -39,7 +39,7 @@ y = W2 ( SiLU(x·W_gate) ⊙ (x·W_up) )
 Через PyPI ставить нечего, просто скопируйте файл:
 
 ```bash
-curl -O https://raw.githubusercontent.com/ENC3LL/SwiGLU/swiglu.py
+curl -O https://raw.githubusercontent.com/VYAREY/SwiGLU/main/Swiglu.py
 ```
 
 Требования:

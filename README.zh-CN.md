@@ -39,7 +39,7 @@ y = W2 ( SiLU(x·W_gate) ⊙ (x·W_up) )
 无需通过 PyPI 安装，直接复制文件即可：
 
 ```bash
-curl -O https://raw.githubusercontent.com/ENC3LL/SwiGLU/swiglu.py
+curl -O https://raw.githubusercontent.com/VYAREY/SwiGLU/main/Swiglu.py
 ```
 
 环境要求：
